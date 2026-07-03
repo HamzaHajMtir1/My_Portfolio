@@ -36,9 +36,6 @@ import JenkinsSvg from "@/public/icons/jenkines.svg";
 import PrometheusSvg from "@/public/icons/Prometheus.svg";
 import GarafanaSvg from "@/public/icons/Garafana.svg";
 
-// Video Editing Tools
-import PremierSvg from "@/public/icons/Premiere_Pro.svg";
-
 // Plateforms
 import AzureSvg from "@/public/icons/Azure.svg";
 import AwsSvg from "@/public/icons/Aws.svg";

@@ -3,11 +3,19 @@ import { type ProjectShowcaseListItem } from "@/components/projects/project-show
 import { siteMetadata } from "@/data/siteMetaData.mjs";
 
 export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
-    {
+  {
     index: 0,
     title: "TakTak",
     href: "/projects",
-    tags: ["React Native","Expressjs", "Prisma", "Microsoft Azure", "Terraform", "GitHub Actions","Expo Go"],
+    tags: [
+      "React Native",
+      "Expressjs",
+      "Prisma",
+      "Microsoft Azure",
+      "Terraform",
+      "GitHub Actions",
+      "Expo Go",
+    ],
     image: {
       LIGHT: "/images/projects/TakTak.jpg",
       DARK: "/images/projects/TakTak.jpg",
@@ -36,7 +44,7 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
 ];
 
 export const PROJECTS_CARD: ProjectCardProps[] = [
-    {
+  {
     name: "TakTak",
     favicon: "/images/projects/logos/TakTak.ico",
     imageUrl: ["/images/projects/TakTak.jpg"],
