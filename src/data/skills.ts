@@ -30,12 +30,18 @@ import DockerSvg from "@/public/icons/docker.svg";
 import AngularSvg from "@/public/icons/angular.svg";
 import LinuxSvg from "@/public/icons/linux.svg";
 import GitHubSvg from "@/public/icons/github.svg";
+import GitHubActionsSvg from "@/public/icons/GitHubActions.svg";
+import TerraformSvg from "@/public/icons/terraform.svg";
+import JenkinsSvg from "@/public/icons/jenkines.svg";
+import PrometheusSvg from "@/public/icons/Prometheus.svg";
+import GarafanaSvg from "@/public/icons/Garafana.svg";
 
 // Video Editing Tools
 import PremierSvg from "@/public/icons/Premiere_Pro.svg";
 
 // Plateforms
-import GoogleSvg from "@/public/icons/google.svg";
+import AzureSvg from "@/public/icons/Azure.svg";
+import AwsSvg from "@/public/icons/Aws.svg";
 
 export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
   {
@@ -145,23 +151,38 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
         name: "Linux",
         icon: LinuxSvg,
       },
+      {
+        name: "Github Actions",
+        icon: GitHubActionsSvg,
+      },
+      {
+        name: "Terraform",
+        icon: TerraformSvg,
+      },
+      {
+        name: "Jenkins",
+        icon: JenkinsSvg,
+      },
+      {
+        name: "Prometheus",
+        icon: PrometheusSvg,
+      },
+      {
+        name: "Grafana",
+        icon: GarafanaSvg,
+      },
     ],
   },
   {
     sectionName: "Platforms",
     skills: [
       {
-        name: "Google Cloud",
-        icon: GoogleSvg,
+        name: "Microsoft Azure",
+        icon: AzureSvg,
       },
-    ],
-  },
-  {
-    sectionName: "Video Editing Tools",
-    skills: [
       {
-        name: "Adobe Premiere Pro",
-        icon: PremierSvg,
+        name: "Amazon Web Services",
+        icon: AwsSvg,
       },
     ],
   },

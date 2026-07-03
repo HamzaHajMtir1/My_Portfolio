@@ -43,7 +43,7 @@ export default function LandingHero() {
                   Hamza Haj Mtir
                 </h1>
                 <span className="ml-2 mt-4 block text-xl font-semibold text-zinc-900 dark:text-zinc-100 md:text-3xl">
-                  Full Stack Developer
+                  Full Stack Developer | Cloud Engineering Student
                 </span>
               </div>
             </FadeUp>

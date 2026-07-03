@@ -3,8 +3,18 @@ import { type ProjectShowcaseListItem } from "@/components/projects/project-show
 import { siteMetadata } from "@/data/siteMetaData.mjs";
 
 export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
-  {
+    {
     index: 0,
+    title: "TakTak",
+    href: "/projects",
+    tags: ["React Native","Expressjs", "Prisma", "Microsoft Azure", "Terraform", "GitHub Actions","Expo Go"],
+    image: {
+      LIGHT: "/images/projects/TakTak.jpg",
+      DARK: "/images/projects/TakTak.jpg",
+    },
+  },
+  {
+    index: 1,
     title: "Wie Empower",
     href: "/projects",
     tags: ["Nextjs", "React", "Tailwindcss", "Json", "Vercel"],
@@ -14,7 +24,7 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
     },
   },
   {
-    index: 1,
+    index: 2,
     title: "IAS/PES ISIMM",
     href: "/projects",
     tags: ["Nextjs", "React", "Tailwindcss", "Json", "Vercel"],
@@ -23,19 +33,17 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
       DARK: "/images/projects/IAS-PES.webp",
     },
   },
-  {
-    index: 2,
-    title: "IEEE SDC",
-    href: "/projects",
-    tags: ["Nextjs", "React", "Tailwindcss", "Json", "Vercel"],
-    image: {
-      LIGHT: "/images/projects/SDC.webp",
-      DARK: "/images/projects/SDC.webp",
-    },
-  },
 ];
 
 export const PROJECTS_CARD: ProjectCardProps[] = [
+    {
+    name: "TakTak",
+    favicon: "/images/projects/logos/TakTak.ico",
+    imageUrl: ["/images/projects/TakTak.jpg"],
+    description:
+      "TakTak is a mobile marketplace application built with React Native and powered by an Express.js backend, Prisma as a database deployed on Microsoft Azure and Terraform for cloud infrastructure automation with CI/CD via GitHub Actions.",
+    sourceCodeHref: "https://github.com/HamzaHajMtir1/TakTak",
+  },
   {
     name: "Wie Empowerment",
     favicon: "/images/projects/logos/WieAct.ico",
