@@ -31,7 +31,7 @@ import AngularSvg from "@/public/icons/angular.svg";
 import LinuxSvg from "@/public/icons/linux.svg";
 import GitHubSvg from "@/public/icons/github.svg";
 import GitHubActionsSvg from "@/public/icons/GitHubActions.svg";
-import TerraformSvg from "@/public/icons/terraform.svg";
+import TerraformSvg from "@/public/icons/Terraform.svg";
 import JenkinsSvg from "@/public/icons/jenkines.svg";
 import PrometheusSvg from "@/public/icons/Prometheus.svg";
 import GarafanaSvg from "@/public/icons/Garafana.svg";
