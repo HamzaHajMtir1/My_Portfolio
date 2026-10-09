@@ -1,8 +1,8 @@
 export const siteMetadata = {
-  title: "Hamza Haj Mtir portfolio",
-  author: "Hamza Haj Mtir",
-  headerTitle: "Hamza Haj Mtir",
-  description: "Full Stack Developer  | Cloud Engineering Student",
+  title: "Hamza HAJ MTIR portfolio",
+  author: "Hamza HAJ MTIR",
+  headerTitle: "Hamza HAJ MTIR",
+  description: "Software Engineer at Glorea Career | Cloud Engineering Student",
   language: "en-us",
   theme: "light",
   siteName: "",

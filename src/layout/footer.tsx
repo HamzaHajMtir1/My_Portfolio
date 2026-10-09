@@ -25,7 +25,7 @@ export default function Footer() {
       <div className="flex w-full flex-col items-center justify-between gap-8 text-center  md:flex-row md:justify-between lg:mx-auto lg:max-w-7xl">
         <span className="text-foreground">
           Developed by{" "}
-          <span className="font-bold text-accent">Hamza Haj Mtir</span> ©{" "}
+          <span className="font-bold text-accent">Hamza HAJ MTIR</span> ©{" "}
           {currentYear}, All rights reserved.
         </span>
         <div className="flex gap-8">

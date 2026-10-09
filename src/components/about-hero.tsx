@@ -31,20 +31,19 @@ export default function AboutHero() {
               Hi, I&apos;m
             </span>
             <h1 className="mt-2 text-5xl font-bold text-accent sm:text-6xl md:text-5xl lg:text-4xl xl:text-6xl">
-              Hamza Haj Mtir
+              Hamza HAJ MTIR
             </h1>
           </FadeUp>
           <FadeUp key="description-1" duration={0.6} delay={0.2}>
             <p className="mt-8 text-base font-medium text-zinc-900 dark:text-zinc-300 sm:text-lg md:text-lg">
-              I turn vision into reality with code. Whether I&apos;m working on
-              a website or any digital product, I bring my commitment to design
-              excellence and user-centered thinking to every project I work on.
+            I build and deploy digital solutions, turning ideas into reliable, scalable, and impactful products. 
+            Combining full-stack development with cloud computing and DevOps, I focus on crafting seamless user experiences 
+            and engineering efficient, secure, and maintainable systems.
             </p>
           </FadeUp>
           <FadeUp key="description-2" duration={0.6} delay={0.4}>
             <p className="mt-8 text-base font-medium text-zinc-900 dark:text-zinc-300 sm:text-lg md:text-lg">
-              Explore my latest projects showcasing my expertise in web
-              development.
+              Explore my latest projects to discover how I bring code, cloud, and innovation together.
             </p>
           </FadeUp>
           <FadeRight

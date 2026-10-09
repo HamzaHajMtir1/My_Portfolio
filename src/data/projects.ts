@@ -5,6 +5,16 @@ import { siteMetadata } from "@/data/siteMetaData.mjs";
 export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
   {
     index: 0,
+    title: "Secure Multi Region Platform",
+    href: "/projects",
+    tags: ["Terraform", "Docker", "Kubernetes", "Azure"],
+    image: {
+      LIGHT: "/images/projects/Secure-Multi-Region-Kubernetes-Platform.png",
+      DARK: "/images/projects/Secure-Multi-Region-Kubernetes-Platform.png",
+    },
+  },
+  {
+    index: 1,
     title: "TakTak",
     href: "/projects",
     tags: [
@@ -22,16 +32,6 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
     },
   },
   {
-    index: 1,
-    title: "Wie Empower",
-    href: "/projects",
-    tags: ["Nextjs", "React", "Tailwindcss", "Json", "Vercel"],
-    image: {
-      LIGHT: "/images/projects/WieAct.webp",
-      DARK: "/images/projects/WieAct.webp",
-    },
-  },
-  {
     index: 2,
     title: "IAS/PES ISIMM",
     href: "/projects",
@@ -44,6 +44,14 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
 ];
 
 export const PROJECTS_CARD: ProjectCardProps[] = [
+  {
+    name: "Secure Multi Region Kubernetes Platform",
+    favicon: "/images/projects/logos/png/Secure-Multi-Region-Kubernetes-Platform-logo.png",
+    imageUrl: ["/images/projects/Secure-Multi-Region-Kubernetes-Platform.png"],
+    description:
+      "A cloud infrastructure deployed across two Azure regions, combining automated Disaster Recovery with end to end DevSecOps. Features a secured CI/CD pipeline that blocks vulnerabilities before deployment, automatic traffic failover between regions, and real-measured RTO/RPO metrics all defined as code using Terraform, Docker, and Kubernetes (AKS).",
+    sourceCodeHref: "https://github.com/HamzaHajMtir1/Secure-Multi-Region-Kubernetes-Platform",
+  },
   {
     name: "TakTak",
     favicon: "/images/projects/logos/TakTak.ico",

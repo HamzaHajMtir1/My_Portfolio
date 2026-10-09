@@ -1,6 +1,9 @@
 packages:
   - .
 
+allowBuilds:
+  '@vercel/speed-insights': false
+
 onlyBuiltDependencies:
   - sharp
   - "@vercel/speed-insights"

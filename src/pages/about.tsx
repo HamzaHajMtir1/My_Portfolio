@@ -15,18 +15,18 @@ export default function About() {
         color="#F25B19"
       />
       <NextSeo
-        title="About | Hamza Haj Mtir"
-        description="Learn more about Hamza Haj Mtir, an experienced professional full stack developer. Discover the journey, skills and passion that drives me to create innovative web and video solutions."
+        title="About | Hamza HAJ MTIR"
+        description="Learn more about Hamza HAJ MTIR, an experienced professional Software Engineer at Glorea Career and Cloud Engineering Student . Discover the journey, skills and passion that drives me to create innovative web and video solutions."
         canonical={`${siteMetadata.siteUrl}/about`}
         openGraph={{
           url: `${siteMetadata.siteUrl}/about`,
-          title: "Learn About Hamza Haj Mtir - Full Stack Developer",
+          title: "Learn About Hamza HAJ MTIR - Software Engineer at Glorea Career | Cloud Engineering Student",
           description:
-            "Dive into the story of Hamza Haj Mtir, a Full Stack Developer. Discover the experience, skills, and passion that fuel a commitment to delivering exceptional web and video solutions.",
+            "Dive into the story of Hamza HAJ MTIR, a Software Engineer at Glorea Career | Cloud Engineering Student. Discover the experience, skills, and passion that fuel a commitment to delivering exceptional web and video solutions.",
           images: [
             {
               url: `${siteMetadata.siteUrl}${siteMetadata.twitterImage}`,
-              alt: "Hamza Haj Mtir - Portfolio Image",
+              alt: "Hamza HAJ MTIR - Portfolio Image",
             },
           ],
           siteName: siteMetadata.siteName,

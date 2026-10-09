@@ -2,6 +2,26 @@ import { type ExperienceShowcaseListItemProps } from "@/components/experience/ex
 
 export const EXPERIENCE: ExperienceShowcaseListItemProps[] = [
   {
+    title: "Software Engineer",
+    organisation: {
+      name: "Glorea Career",
+      href: "https://gloreacareer.com/",
+    },
+    date: "July 2026 - Present",
+    location: "Hybride",
+    description: "Developing software solutions for the company",
+  },
+  {
+    title: "Cloud Engineer Intern",
+    organisation: {
+      name: "Sindibad Group",
+      href: "https://sindibadgroup.com/",
+    },
+    date: "July 2026 - September 2026",
+    location: "Hybride",
+    description: "Implemented NAS-based backup and archiving for security reports and application servers, and contributed to security incident response.",
+  },
+  {
     title: "PFE internship",
     organisation: {
       name: "Sindibad Group",

@@ -40,10 +40,10 @@ export default function LandingHero() {
             <FadeUp key="title-main" duration={0.6}>
               <div>
                 <h1 className="bg-accent bg-clip-text py-2 text-5xl font-bold text-transparent sm:text-6xl md:text-7xl xl:text-8xl">
-                  Hamza Haj Mtir
+                  Hamza HAJ MTIR
                 </h1>
                 <span className="ml-2 mt-4 block text-xl font-semibold text-zinc-900 dark:text-zinc-100 md:text-3xl">
-                  Full Stack Developer | Cloud Engineering Student
+                  Software Engineer at Glorea Career | Cloud Engineering Student
                 </span>
               </div>
             </FadeUp>
@@ -51,7 +51,7 @@ export default function LandingHero() {
               <div className="ml-2 mt-8 max-w-3xl text-base font-semibold text-zinc-900 dark:text-zinc-200 sm:text-base md:text-2xl">
                 <span className="text-xl text-accent sm:text-3xl">Hi</span>,
                 I&apos;m
-                <span className="text-accent"> Hamza Haj Mtir</span> , I turn
+                <span className="text-accent"> Hamza HAJ MTIR</span> , I turn
                 your vision into reality.
               </div>
             </FadeUp>

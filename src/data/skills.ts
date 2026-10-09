@@ -12,6 +12,7 @@ import JavaSvg from "@/public/icons/java.svg";
 import PHPSvg from "@/public/icons/PHP.svg";
 import BootstrapSvg from "@/public/icons/Bootstrap.svg";
 import DjangoSVG from "@/public/icons/django.svg";
+import RestApiSvg from "@/public/icons/RestApi.svg";
 
 // CMS
 import WordPressSvg from "@/public/icons/Wordpress.svg";
@@ -33,14 +34,108 @@ import GitHubSvg from "@/public/icons/github.svg";
 import GitHubActionsSvg from "@/public/icons/GitHubActions.svg";
 import TerraformSvg from "@/public/icons/Terraform.svg";
 import JenkinsSvg from "@/public/icons/jenkines.svg";
+
+// Cloud & DevOps
+import AzureSvg from "@/public/icons/Azure.svg";
+import AwsSvg from "@/public/icons/Aws.svg";
+import KubernetesSvg from "@/public/icons/Kubernetes.svg";
+import DockerComposeSvg from "@/public/icons/DockerCompose.svg";
+import CloudDeploymentSvg from "@/public/icons/CloudDeployment.svg";
+import DevSecOpsSvg from "@/public/icons/DevSecOps.svg";
+
+// Monitoring & Observability
 import PrometheusSvg from "@/public/icons/Prometheus.svg";
 import GarafanaSvg from "@/public/icons/Garafana.svg";
 
-// Plateforms
-import AzureSvg from "@/public/icons/Azure.svg";
-import AwsSvg from "@/public/icons/Aws.svg";
+// Infrastructure & Storage
+import NasSvg from "@/public/icons/Nas.svg";
+import QnapSvg from "@/public/icons/Qnap.svg";
+import StorageManagementSvg from "@/public/icons/StorageManagement.svg";
+
+// Security & Quality
+import SonarQubeSvg from "@/public/icons/SonarQube.svg";
+import SonarCloudSvg from "@/public/icons/SonarCloud.svg";
 
 export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
+  {
+    sectionName: "Cloud & DevOps",
+    skills: [
+      {
+        name: "Azure",
+        icon: AzureSvg,
+      },
+      {
+        name: "AWS",
+        icon: AwsSvg,
+      },
+      {
+        name: "Docker",
+        icon: DockerSvg,
+      },
+      {
+        name: "Kubernetes",
+        icon: KubernetesSvg,
+      },
+      {
+        name: "Terraform",
+        icon: TerraformSvg,
+      },
+      {
+        name: "GitHub Actions",
+        icon: GitHubActionsSvg,
+      },
+      {
+        name: "Jenkins",
+        icon: JenkinsSvg,
+      },
+      {
+        name: "Linux",
+        icon: LinuxSvg,
+      },
+      {
+        name: "Docker Compose",
+        icon: DockerComposeSvg,
+      },
+      {
+        name: "Cloud Deployment",
+        icon: CloudDeploymentSvg,
+      },
+      {
+        name: "DevSecOps",
+        icon: DevSecOpsSvg,
+      },
+    ],
+  },
+  {
+    sectionName: "Monitoring & Observability",
+    skills: [
+      {
+        name: "Prometheus",
+        icon: PrometheusSvg,
+      },
+      {
+        name: "Grafana",
+        icon: GarafanaSvg,
+      },
+    ],
+  },
+  {
+    sectionName: "Infrastructure & Storage",
+    skills: [
+      {
+        name: "NAS",
+        icon: NasSvg,
+      },
+      {
+        name: "QNAP",
+        icon: QnapSvg,
+      },
+      {
+        name: "Storage Management",
+        icon: StorageManagementSvg,
+      },
+    ],
+  },
   {
     sectionName: "Programming languages, Frameworks and Libraries",
     skills: [
@@ -91,24 +186,6 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
     ],
   },
   {
-    sectionName: "CMS",
-    skills: [
-      {
-        name: "WordPress",
-        icon: WordPressSvg,
-      },
-    ],
-  },
-  {
-    sectionName: "ERP",
-    skills: [
-      {
-        name: "Odoo",
-        icon: OdooSVG,
-      },
-    ],
-  },
-  {
     sectionName: "Databases and ORMs",
     skills: [
       {
@@ -130,7 +207,7 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
     ],
   },
   {
-    sectionName: "Tools and Technologies",
+    sectionName: "Development & Tools",
     skills: [
       {
         name: "Git",
@@ -141,46 +218,30 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
         icon: GitHubSvg,
       },
       {
-        name: "Docker",
-        icon: DockerSvg,
+        name: "Rest API",
+        icon: RestApiSvg,
       },
       {
-        name: "Linux",
-        icon: LinuxSvg,
+        name: "Wordpress",
+        icon: WordPressSvg,
       },
       {
-        name: "Github Actions",
-        icon: GitHubActionsSvg,
-      },
-      {
-        name: "Terraform",
-        icon: TerraformSvg,
-      },
-      {
-        name: "Jenkins",
-        icon: JenkinsSvg,
-      },
-      {
-        name: "Prometheus",
-        icon: PrometheusSvg,
-      },
-      {
-        name: "Grafana",
-        icon: GarafanaSvg,
+        name: "Odoo",
+        icon: OdooSVG,
       },
     ],
   },
   {
-    sectionName: "Platforms",
+    sectionName: "Security & Quality",
     skills: [
       {
-        name: "Microsoft Azure",
-        icon: AzureSvg,
+        name: "SonarQube",
+        icon: SonarQubeSvg,
       },
-      {
-        name: "Amazon Web Services",
-        icon: AwsSvg,
-      },
+  //    {
+   //     name: "SonarCloud",
+   //     icon: SonarCloudSvg,
+   //   },
     ],
   },
 ];

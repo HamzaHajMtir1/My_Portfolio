@@ -13,18 +13,18 @@ export default function Projects() {
         color="#F25B19"
       />
       <NextSeo
-        title="Projects by Hamza Haj Mtir"
-        description="Explore a collection of projects by Hamza Haj Mtir, a seasoned Full Stack Developer. From innovative web applications to responsive interfaces, discover the depth and diversity of my work."
+        title="Projects by Hamza HAJ MTIR"
+        description="Explore a collection of projects by Hamza HAJ MTIR, a Software Engineer at Glorea Career | Cloud Engineering Student . From innovative web applications to responsive interfaces, discover the depth and diversity of my work."
         canonical={`${siteMetadata.siteUrl}/projects`}
         openGraph={{
           url: `${siteMetadata.siteUrl}/projects`,
-          title: "Discover Projects by Hamza Haj Mtir - Full Stack Developer",
+          title: "Discover Projects by Hamza HAJ MTIR - Software Engineer at Glorea Career | Cloud Engineering Student ",
           description:
-            "Explore a showcase of projects crafted by Hamza Haj Mtir, a Full Stack Developer. See the fusion of creativity and technology in web development and video editing.",
+            "Explore a showcase of projects crafted by Hamza HAJ MTIR, a Software Engineer at Glorea Career | Cloud Engineering Student . See the fusion of creativity and technology in web development and video editing.",
           images: [
             {
               url: `${siteMetadata.siteUrl}${siteMetadata.twitterImage}`,
-              alt: "Hamza Haj Mtir - Portfolio Image",
+              alt: "Hamza HAJ MTIR - Portfolio Image",
             },
           ],
           siteName: siteMetadata.siteName,

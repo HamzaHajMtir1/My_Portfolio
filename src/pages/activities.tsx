@@ -20,18 +20,18 @@ export default function Activities() {
 
       {/* SEO Configuration */}
       <NextSeo
-        title="Activities | Hamza Haj Mtir"
-        description="Explore Hamza Haj Mtir's community involvement, leadership roles, and tech activities. Discover workshops, events, and contributions to student organizations and tech communities."
+        title="Activities | Hamza HAJ MTIR"
+        description="Explore Hamza HAJ MTIR's community involvement, leadership roles, and tech activities. Discover workshops, events, and contributions to student organizations and tech communities."
         canonical={`${siteMetadata.siteUrl}/activities`}
         openGraph={{
           url: `${siteMetadata.siteUrl}/activities`,
-          title: "Activities & Community Involvement | Hamza Haj Mtir",
+          title: "Activities & Community Involvement | Hamza HAJ MTIR",
           description:
             "Leadership, collaboration, and community engagement through tech organizations, workshops, and student initiatives.",
           images: [
             {
               url: `${siteMetadata.siteUrl}${siteMetadata.twitterImage}`,
-              alt: "Hamza Haj Mtir - Activities",
+              alt: "Hamza HAJ MTIR - Activities",
             },
           ],
           siteName: siteMetadata.siteName,
