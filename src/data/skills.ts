@@ -12,7 +12,7 @@ import JavaSvg from "@/public/icons/java.svg";
 import PHPSvg from "@/public/icons/PHP.svg";
 import BootstrapSvg from "@/public/icons/Bootstrap.svg";
 import DjangoSVG from "@/public/icons/django.svg";
-import RestApiSvg from "@/public/icons/RestApi.svg";
+import RestApiSvg from "@/public/icons/RestAPI.svg";
 
 // CMS
 import WordPressSvg from "@/public/icons/Wordpress.svg";
@@ -48,8 +48,8 @@ import PrometheusSvg from "@/public/icons/Prometheus.svg";
 import GarafanaSvg from "@/public/icons/Garafana.svg";
 
 // Infrastructure & Storage
-import NasSvg from "@/public/icons/Nas.svg";
-import QnapSvg from "@/public/icons/Qnap.svg";
+import NasSvg from "@/public/icons/NAS.svg";
+import QnapSvg from "@/public/icons/qnap.svg";
 import StorageManagementSvg from "@/public/icons/StorageManagement.svg";
 
 // Security & Quality
