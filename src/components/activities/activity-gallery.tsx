@@ -35,7 +35,7 @@ function AlbumCard({ album, index, onClick }: AlbumCardProps) {
       onClick={onClick}
     >
       {/* Album cover image */}
-      <div className="aspect-[4/3] w-full">
+      <div className="relative aspect-[4/3] w-full">
         {imageError ? (
           <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-zinc-700 to-zinc-800 p-4 text-center">
             <HiPhoto className="mb-2 h-12 w-12 text-zinc-500" />
@@ -103,17 +103,25 @@ function MediaThumbnail({
 
   return (
     <motion.button
+      type="button"
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: index * 0.05 }}
-      onClick={onClick}
+      onClick={(e) => {
+        e.stopPropagation();
+        onClick();
+      }}
       className={`relative aspect-video w-24 shrink-0 overflow-hidden rounded-lg transition-all sm:w-32 ${
         isActive
           ? "ring-2 ring-accent ring-offset-2 ring-offset-black"
           : "opacity-70 hover:opacity-100"
       }`}
     >
-      {imageError ? (
+      {media.type === "video" && !media.thumbnail ? (
+        <div className="flex h-full w-full items-center justify-center bg-zinc-800">
+          <HiFilm className="h-6 w-6 text-zinc-400" />
+        </div>
+      ) : imageError ? (
         <div className="flex h-full w-full items-center justify-center bg-zinc-700">
           <HiPhoto className="h-6 w-6 text-zinc-500" />
         </div>
@@ -215,7 +223,10 @@ function AlbumLightbox({ album, isOpen, onClose }: AlbumLightboxProps) {
           onClick={onClose}
         >
           {/* Header with album title and close button */}
-          <div className="flex items-center justify-between p-4">
+          <div
+            className="flex items-center justify-between p-4"
+            onClick={(e) => e.stopPropagation()}
+          >
             <h3 className="hidden text-lg font-semibold text-white sm:block">
               {album.title}
             </h3>
@@ -232,11 +243,18 @@ function AlbumLightbox({ album, isOpen, onClose }: AlbumLightboxProps) {
           {/* Main media viewer */}
           <div
             className="relative flex flex-1 items-center justify-center px-4"
-            onClick={(e) => e.stopPropagation()}
+            onClick={(e) => {
+              if (e.target === e.currentTarget) {
+                onClose();
+              }
+            }}
           >
             {/* Previous button */}
             <button
-              onClick={() => setCurrentIndex((prev) => Math.max(0, prev - 1))}
+              onClick={(e) => {
+                e.stopPropagation();
+                setCurrentIndex((prev) => Math.max(0, prev - 1));
+              }}
               className="absolute left-4 z-10 rounded-full bg-zinc-800/80 p-2 text-white transition-colors hover:bg-zinc-700 disabled:opacity-30"
               disabled={currentIndex === 0}
               aria-label="Previous"
@@ -251,6 +269,7 @@ function AlbumLightbox({ album, isOpen, onClose }: AlbumLightboxProps) {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.2 }}
               className="relative flex h-[60vh] w-full max-w-5xl items-center justify-center sm:h-[70vh]"
+              onClick={(e) => e.stopPropagation()}
             >
               {mediaError ? (
                 <div className="flex flex-col items-center justify-center rounded-xl bg-zinc-800 p-8">
@@ -284,11 +303,12 @@ function AlbumLightbox({ album, isOpen, onClose }: AlbumLightboxProps) {
 
             {/* Next button */}
             <button
-              onClick={() =>
+              onClick={(e) => {
+                e.stopPropagation();
                 setCurrentIndex((prev) =>
                   Math.min(album.media.length - 1, prev + 1),
-                )
-              }
+                );
+              }}
               className="absolute right-4 z-10 rounded-full bg-zinc-800/80 p-2 text-white transition-colors hover:bg-zinc-700 disabled:opacity-30"
               disabled={currentIndex === album.media.length - 1}
               aria-label="Next"
@@ -299,13 +319,19 @@ function AlbumLightbox({ album, isOpen, onClose }: AlbumLightboxProps) {
 
           {/* Caption */}
           {currentMedia.caption && (
-            <div className="px-4 py-2 text-center">
+            <div
+              className="px-4 py-2 text-center"
+              onClick={(e) => e.stopPropagation()}
+            >
               <p className="text-sm text-white">{currentMedia.caption}</p>
             </div>
           )}
 
           {/* Thumbnail strip */}
-          <div className="border-t border-zinc-800 p-4">
+          <div
+            className="border-t border-zinc-800 p-4"
+            onClick={(e) => e.stopPropagation()}
+          >
             <div className="mx-auto flex max-w-4xl gap-2 overflow-x-auto pb-2">
               {album.media.map((media, index) => (
                 <MediaThumbnail

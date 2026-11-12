@@ -152,6 +152,16 @@ export const WORKSHOPS: Workshop[] = [
     type: "event",
     role: "participant",
   },
+  {
+    id: "ws-6",
+    title: "From Prompt to Visual Impact — Sharing Knowledge Through AI & Design",
+    description:
+      "Discover how AI can transform your ideas into impactful visuals in an engaging workshop.",
+    date: "Oct 2026",
+    topics: ["topicAI", "Design", "SDG", "Collaboration"],
+    type: "workshop",
+    role: "trainer",
+  },
 ];
 
 // Gallery Albums Data
@@ -361,6 +371,71 @@ export const GALLERY_ALBUMS: Album[] = [
         src: "/images/activities/IES SYP 2025/6.jpg",
         alt: "IEEE IES Students & Young Professionals Congress 2025",
         caption: "SYP Picture",
+      },
+    ],
+  },
+  {
+    id: "album-6",
+    title: "From Prompt to Visual Impact - Sharing Knowledge Through AI & Design",
+    description: "Discover how AI can transform your ideas into impactful visuals in an engaging workshop.",
+    coverImage: "/images/activities/AI & Design/AI&Design.jpg",
+    date: "Oct 2026",
+    media: [
+       {
+        id: "AI-&-Design-1",
+        type: "image",
+        src: "/images/activities/AI & Design/AI&Design.jpg",
+        alt: "Discover how AI can transform your ideas into impactful visuals in an engaging workshop.",
+        caption: "AI & Design Picture",
+      },
+      {
+        id: "AI-&-Design-2",
+        type: "image",
+        src: "/images/activities/AI & Design/1.jpg",
+        alt: "Discover how AI can transform your ideas into impactful visuals in an engaging workshop.",
+        caption: "AI & Design Picture",
+      },
+      {
+        id: "AI-&-Design-3",
+        type: "image",
+        src: "/images/activities/AI & Design/2.jpg",
+        alt: "Discover how AI can transform your ideas into impactful visuals in an engaging workshop.",
+        caption: "AI & Design Picture",
+      },
+      {
+        id: "AI-&-Design-4",
+        type: "image",
+        src: "/images/activities/AI & Design/3.jpg",
+        alt: "Discover how AI can transform your ideas into impactful visuals in an engaging workshop.",
+        caption: "AI & Design Picture",
+      },
+      {
+        id: "AI-&-Design-5",
+        type: "image",
+        src: "/images/activities/AI & Design/4.jpg",
+        alt: "Discover how AI can transform your ideas into impactful visuals in an engaging workshop.",
+        caption: "AI & Design Picture",
+      },
+      {
+        id: "AI-&-Design-6",
+        type: "image",
+        src: "/images/activities/AI & Design/5.jpg",
+        alt: "Discover how AI can transform your ideas into impactful visuals in an engaging workshop.",
+        caption: "AI & Design Picture",
+      },
+      {
+        id: "AI-&-Design-7",
+        type: "image",
+        src: "/images/activities/AI & Design/6.jpg",
+        alt: "Discover how AI can transform your ideas into impactful visuals in an engaging workshop.",
+        caption: "AI & Design Picture",
+      },
+      {
+        id: "AI-&-Design-8",
+        type: "image",
+        src: "/images/activities/AI & Design/7.jpg",
+        alt: "Discover how AI can transform your ideas into impactful visuals in an engaging workshop.",
+        caption: "AI & Design Picture",
       },
     ],
   },
