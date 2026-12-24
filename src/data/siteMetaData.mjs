@@ -2,7 +2,7 @@ export const siteMetadata = {
   title: "Hamza HAJ MTIR portfolio",
   author: "Hamza HAJ MTIR",
   headerTitle: "Hamza HAJ MTIR",
-  description: "Software Engineer at Glorea Career | Cloud Engineering Student",
+  description: "Cloud Computing & Network Engineer",
   language: "en-us",
   theme: "light",
   siteName: "",

@@ -18,14 +18,14 @@ export default function Home() {
         color="#F25B19"
       />
       <NextSeo
-        title="Hamza HAJ MTIR - Software Engineer at Glorea Career | Cloud Engineering Student "
-        description="Explore the professional portfolio of Hamza HAJ MTIR, an experienced professional Software Engineer at Glorea Career and Cloud Engineering Student . Discover the journey, skills and passion that drives me to create innovative web and video solutions."
+        title="Hamza HAJ MTIR - Cloud Computing & Network Engineer"
+        description="Explore the professional portfolio of Hamza HAJ MTIR, an experienced professional Cloud Computing & Network Engineer. Discover the journey, skills and passion that drives me to create innovative web and video solutions."
         canonical={siteMetadata.siteUrl}
         openGraph={{
           url: siteMetadata.siteUrl,
-          title: "Hamza HAJ MTIR - Software Engineer at Glorea Career | Cloud Engineering Student Developer",
+          title: "Hamza HAJ MTIR - Cloud Computing & Network Engineer",
           description:
-            "Explore my journey, recent projects, and expertise as a Software Engineer at Glorea Career | Cloud Engineering Student ",
+            "Explore my journey, recent projects, and expertise as a Cloud Computing & Network Engineer",
           images: [
             {
               url: `${siteMetadata.siteUrl}${siteMetadata.twitterImage}`,

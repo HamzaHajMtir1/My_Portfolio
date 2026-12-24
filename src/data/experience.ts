@@ -7,7 +7,7 @@ export const EXPERIENCE: ExperienceShowcaseListItemProps[] = [
       name: "Glorea Career",
       href: "https://gloreacareer.com/",
     },
-    date: "July 2026 - Present",
+    date: "July 2026 - November 2026",
     location: "Hybride",
     description: "Developing software solutions for the company",
   },

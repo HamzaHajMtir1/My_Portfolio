@@ -43,7 +43,7 @@ export default function LandingHero() {
                   Hamza HAJ MTIR
                 </h1>
                 <span className="ml-2 mt-4 block text-xl font-semibold text-zinc-900 dark:text-zinc-100 md:text-3xl">
-                  Software Engineer at Glorea Career | Cloud Engineering Student
+                  Cloud Computing & Network Engineer
                 </span>
               </div>
             </FadeUp>
